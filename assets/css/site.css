@@ -198,7 +198,8 @@ figcaption { font-size: 0.88rem; line-height: 1.7; color: var(--ink-2); margin-t
 .fig-runner .piece { fill: url(#dots); stroke: var(--ink); stroke-width: 2.4; stroke-linejoin: round; }
 .fig-runner .tag { fill: #fff; stroke: var(--ink); stroke-width: 2.2; }
 .fig-runner .tagtxt { font: 700 26px var(--font-serif); fill: var(--ink); }
-.fig-runner .ghost { fill: none; stroke: var(--ink-2); stroke-width: 1.2; stroke-dasharray: 3 3; }
+.fig .secline { fill: none; stroke: var(--ink); stroke-width: 1.8; stroke-dasharray: 22 5 3 5; }
+.fig .sectxt { font: 700 28px var(--font-serif); fill: var(--ink); paint-order: stroke; stroke: #fff; stroke-width: 7; stroke-linejoin: round; }
 .fig .figtxt.small { font-size: 15px; stroke-width: 5; }
 /* 幅600前後の小さな図では、表示したときの番号の大きさを図1・図3にそろえる */
 .fig-oden .part .refnum, .fig-sunpu .part .refnum, .fig-runner .part .refnum { font-size: 26px; stroke-width: 7; }

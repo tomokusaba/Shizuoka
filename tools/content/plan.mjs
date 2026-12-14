@@ -99,7 +99,7 @@ export const plan = {
           dur: L('約5時間・推測', 'About 5 hours, guess'),
           steps: [
             { tm: '10:30', t: L('JRで静岡から清水へ。東口を出てすぐの河岸の市で、まぐろの昼ごはん。', 'JR from Shizuoka to Shimizu. Tuna for lunch at Kashi-no-Ichi, just outside the east exit.'), href: 'eat/#kashinoichi', guess: true },
-            { tm: '12:15', t: L('江尻の乗り場から水上バスで三保へ（江尻発は毎時15分、三保まで約15分）。', 'Water bus from Ejiri to Miho (departing at :15 past the hour, about 15 min).'), href: 'see/#cruise' },
+            { tm: '12:15', t: L('江尻の乗り場から水上バスで三保へ（江尻発は毎時15分、三保まで約15分）。', 'Water bus from Ejiri to Miho (departing at :15 past the hour, about 15 min).'), href: 'see/#cruise', guess: true },
             { tm: '12:40', t: L('御穂神社から「神の道」を歩いて、羽衣の松と三保松原へ。みほしるべで展示を見る。', 'Walk Kami-no-michi from Miho Shrine to the Hagoromo pine and the pine shore; see the exhibits at Mihoshirube.'), href: 'see/#miho', guess: true },
             { tm: '14:30', t: L('三保山の手線のバスで清水駅へ（約25分）。時間があれば、途中でエスパルスドリームプラザに寄る。', 'Miho Yamanote bus back to Shimizu Station (about 25 min), stopping at S-Pulse Dream Plaza if time allows.'), href: 'see/#dreamplaza', guess: true },
           ],

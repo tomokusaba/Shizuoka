@@ -73,7 +73,7 @@ export function figMap(lang, parts, copy) {
       const name = pick(p.name, lang);
       const tip = p.kind === 'edge' ? '' : `<title>${esc(`${p.ref} ${name}`)}</title>`;
       return `<a class="part${subject}" href="${esc(p.href)}" data-ref="${p.ref}" aria-label="${esc(`${p.ref}: ${name}`)}">${tip}
-      <path class="leader" pathLength="1" d="M${p.lx} ${p.ly} Q${mx.toFixed(1)} ${my.toFixed(1)} ${tx} ${ty}"/>${mark}
+      <path class="leader" pathLength="1" d="M${p.lx} ${p.ly} Q${mx.toFixed(1)} ${my.toFixed(1)} ${tx} ${ty}"${p.kind === 'edge' ? ' marker-end="url(#arrow)"' : ''}/>${mark}
       <circle class="hit" cx="${p.lx}" cy="${p.ly}" r="22"/>
       <text class="refnum" x="${p.lx}" y="${p.ly + 7}" text-anchor="middle">${p.ref}</text></a>`;
     })
@@ -81,6 +81,16 @@ export function figMap(lang, parts, copy) {
   const [abx, aby] = pt(138.381, 34.951);
   const [rlx, rly] = pt(138.427, 34.9805);
   const scale = PX_PER_KM * 2;
+  // 断面線 3–3: 日本平（20）から久能山（22）を通って海へ。Fig.3 の断面の位置
+  const [sax, say] = pt(138.46516, 34.96893);
+  const [sbx, sby] = pt(138.4676, 34.96479);
+  const slen = Math.hypot(sbx - sax, sby - say);
+  const [ux, uy] = [(sbx - sax) / slen, (sby - say) / slen];
+  const s0 = [sax - ux * 46, say - uy * 46];
+  const s1 = [sbx + ux * 64, sby + uy * 64];
+  // 「3」は線の西側に置く（日本平・久能山の番号は東側にある）
+  const secTag = ([x, y]) => `<text class="sectxt" x="${(x - uy * 18).toFixed(1)}" y="${(y + ux * 18 + 9).toFixed(1)}" text-anchor="middle">3</text>`;
+  const section = `<g class="section-line" aria-hidden="true"><path class="secline" d="M${s0[0].toFixed(1)} ${s0[1].toFixed(1)} L${s1[0].toFixed(1)} ${s1[1].toFixed(1)}"/>${secTag(s0)}${secTag(s1)}</g>`;
   return `<svg class="fig fig-map" viewBox="0 0 ${MAP.w} ${MAP.h}" role="img" aria-labelledby="map-t map-d">
   <title id="map-t">${esc(copy.title)}</title>
   <desc id="map-d">${esc(copy.desc)}</desc>
@@ -105,6 +115,7 @@ export function figMap(lang, parts, copy) {
   <text class="maptxt" x="${pt(138.47, 35.006)[0]}" y="${pt(138.47, 35.006)[1]}" text-anchor="middle">${esc(copy.shizutetsu)}</text>
   <g class="north" transform="translate(956 70)"><path class="ln" d="M0 28V-26"/><path class="arrowhead" d="M0 -34 L-8 -14 L8 -14 Z"/><text class="maptxt" y="-42" text-anchor="middle">N</text></g>
   <g class="scalebar" transform="translate(${(960 - scale).toFixed(1)} 652)"><path class="ln" d="M0 0H${scale.toFixed(1)}M0 -6V6M${scale.toFixed(1)} -6V6"/><text class="maptxt" x="${(scale / 2).toFixed(1)}" y="-12" text-anchor="middle">2 km</text></g>
+  ${section}
   ${items}
   <rect class="sheetline" x="1" y="1" width="${MAP.w - 2}" height="${MAP.h - 2}"/>
 </svg>`;
@@ -117,14 +128,14 @@ export const MAP_PARTS = [
   { ref: 14, lon: 138.38298, lat: 34.97928, lx: 300, ly: 214, key: 'sunpu' },
   { ref: 16, lon: 138.37547, lat: 34.98344, lx: 176, ly: 250, key: 'sengen' },
   { ref: 18, lon: 138.40792, lat: 34.95656, lx: 470, ly: 520, key: 'toro' },
-  { ref: 20, lon: 138.46516, lat: 34.96893, lx: 600, ly: 300, key: 'nihondaira' },
-  { ref: 22, lon: 138.4676, lat: 34.96479, lx: 712, ly: 520, key: 'kunozan' },
+  { ref: 20, lon: 138.46516, lat: 34.96893, lx: 700, ly: 330, key: 'nihondaira' },
+  { ref: 22, lon: 138.4676, lat: 34.96479, lx: 770, ly: 440, key: 'kunozan' },
   { ref: 24, lon: 138.52252, lat: 34.99559, lx: 930, ly: 330, key: 'miho' },
   { ref: 26, lon: 138.49276, lat: 35.01083, lx: 690, ly: 96, key: 'shimizu' },
   { ref: 28, lon: 138.33846, lat: 34.95002, lx: 80, ly: 392, key: 'mariko' },
   { ref: 30, lon: 138.36839, lat: 34.92366, lx: 112, ly: 600, key: 'mochimune' },
   { ref: 32, lon: 138.44631, lat: 34.99192, lx: 520, ly: 176, key: 'kusanagi' },
-  { ref: 34, kind: 'edge', tx: 862, ty: 6, lx: 840, ly: 52, key: 'yui' },
+  { ref: 34, kind: 'edge', tx: 930, ty: 4, lx: 900, ly: 52, key: 'yui' },
   { ref: 36, kind: 'edge', tx: 548, ty: 6, lx: 520, ly: 56, key: 'fuji' },
 ];
 
@@ -191,7 +202,7 @@ export function figSection(lang, copy) {
   <path class="stair" d="M${steps}"/>
   <path class="dim" d="M210 ${y0} V${h(307)}" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
   <path class="ext" d="M200 ${h(307)} H296"/>
-  <text class="dimtxt" x="196" y="${Number(h(160)).toFixed(1)}" text-anchor="end">${esc(copy.h1)}</text>
+  <text class="dimtxt" x="196" y="${(Number(h(307)) - 12).toFixed(1)}" text-anchor="end">${esc(copy.h1)}</text>
   <path class="dim" d="M880 ${y0} V${h(216)}" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
   <path class="ext" d="M672 ${h(216)} H890"/>
   <text class="dimtxt" x="994" y="${(Number(h(216)) - 18).toFixed(1)}" text-anchor="end">${esc(copy.h2)}</text>
@@ -247,7 +258,6 @@ export function figRunner(lang, copy) {
   <circle class="piece" cx="452" cy="250" r="18"/>
   <rect class="piece" x="480" y="234" width="36" height="34"/>
   <path class="ln" d="M350 250 H536"/>
-  <path class="ghost" d="M226 112 h34 v20 h-34 Z M342 270 h-18 M534 250 h12"/>
   ${lab(502, [80, 326], [60, 372])}${lab(504, [170, 202], [232, 214])}${lab(506, [170, 128], [272, 40])}${lab(508, [136, 18], [196, -6])}
 </svg>`;
 }

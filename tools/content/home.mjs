@@ -30,8 +30,8 @@ export const home = {
     bay: L('駿河湾', 'Suruga Bay'),
     shizutetsu: L('静鉄', 'Shizutetsu'),
     caption: L(
-      '海岸線・川・線路はOpenStreetMapのデータ（© OpenStreetMap contributors）を簡略化した略図で、測量図ではない。番号は、符号の説明と各シートの項目にそろえてある。円は会場からの直線距離。',
-      'Coastline, rivers, and railways are simplified from OpenStreetMap data (© OpenStreetMap contributors), for orientation, not a survey. The numerals match the index and the entries on each sheet. Circles show straight-line distance from the venue.',
+      '海岸線・川・線路はOpenStreetMapのデータ（© OpenStreetMap contributors）を簡略化した略図で、測量図ではない。番号は、符号の説明と各シートの項目にそろえてある。円は会場からの直線距離。一点鎖線3–3は、Fig.3（観る）の断面の位置。',
+      'Coastline, rivers, and railways are simplified from OpenStreetMap data (© OpenStreetMap contributors), for orientation, not a survey. The numerals match the index and the entries on each sheet. Circles show straight-line distance from the venue. The chain line 3–3 marks the section drawn in Fig.3 (See).',
     ),
   },
   parts: {

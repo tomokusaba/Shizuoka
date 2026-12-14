@@ -115,9 +115,9 @@ export const eat = {
         {
           id: 'togakushi', reach: 'walk', ll: [34.97426, 138.38217], sched: { unknown: true }, conf: 'check', pick: true,
           name: L('戸隠（呉服町）', 'Togakushi (Gofukucho)'), kana: 'とがくし',
-          body: L('静岡伊勢丹の近く、呉服町通りから一本入った路地にある、そばとうどんの店。筆者が静岡に来ると必ず寄る。会場から歩いて行ける。', 'A soba and udon shop in a lane one street off Gofukucho-dori, near Shizuoka Isetan. The author never visits Shizuoka without stopping here, and it is a walk from the venue.'),
+          body: L('静岡伊勢丹の近くにある、そばとうどんの店。筆者が静岡に来ると必ず寄る。会場から歩いて行ける。', 'A soba and udon shop near Shizuoka Isetan. The author never visits Shizuoka without stopping here, and it is a walk from the venue.'),
           facts: [
-            [L('場所', 'Location'), L('葵区呉服町2-2-19、TEL 054-255-6750（食べログの掲載）。食べログの表記は「伊勢丹のそば」', 'Gofukucho 2-2-19, Aoi-ku, +81-54-255-6750 (per Tabelog), described there as "near Isetan"')],
+            [L('場所', 'Location'), L('葵区呉服町2-2-19、TEL 054-255-6750（食べログの掲載）。食べログの表記は「伊勢丹のそば　新静岡駅から510m」', 'Gofukucho 2-2-19, Aoi-ku, +81-54-255-6750 (per Tabelog), described there as "near Isetan, 510 m from Shin-Shizuoka Station"')],
             [L('時間', 'Hours'), L('食べログに営業時間と定休日の掲載がない。行く前に電話で確かめる', 'Tabelog lists no hours or closing day; call before you go')],
             [L('支払い', 'Payment'), L('カード・電子マネーは不可、QRコード決済は可（食べログの掲載）。全席禁煙', 'No cards or e-money; QR-code payments accepted (per Tabelog). No smoking')],
             [L('見分け方', 'Which one'), L('市内には「戸隠」を名乗るそば屋がほかにもあると口コミにある。住所で確かめる', 'Reviews mention other soba shops in town with the same name; go by the address')],
