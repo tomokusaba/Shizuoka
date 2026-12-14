@@ -218,6 +218,7 @@ figcaption { font-size: 0.88rem; line-height: 1.7; color: var(--ink-2); margin-t
 .dl { margin: 1.4rem 0 0; display: grid; grid-template-columns: max-content 1fr; gap: 0.35rem 1.2rem; font-size: 0.97rem; line-height: 1.6; }
 .dl dt { font-weight: 700; color: var(--ink-2); }
 .dl dd { margin: 0; }
+@media (max-width: 480px) { .dl { grid-template-columns: 1fr; gap: 0; } .dl dd { margin-bottom: 0.6rem; } }
 .stamp { display: inline-block; margin-top: 1.3rem; border: 1px solid var(--ink); padding: 0.45rem 0.8rem; font-size: 0.86rem; line-height: 1.5; max-width: 30rem; }
 
 /* 符号の説明（索引） */
@@ -263,6 +264,12 @@ figcaption { font-size: 0.88rem; line-height: 1.7; color: var(--ink-2); margin-t
 .facts { margin: 0.7rem 0 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 0.25rem 1rem; font-size: 0.92rem; line-height: 1.65; }
 .facts dt { color: var(--muted); font-weight: 600; }
 .facts dd { margin: 0; }
+@media (max-width: 480px) {
+  .entry { grid-template-columns: 3.4rem minmax(0, 1fr); column-gap: 0.6rem; }
+  .entry .rn { font-size: 1.3rem; }
+  .facts { grid-template-columns: 1fr; gap: 0; }
+  .facts dd { margin-bottom: 0.45rem; }
+}
 .srcline { margin: 0.7rem 0 0; font-size: 0.82rem; line-height: 1.6; color: var(--muted); display: flex; flex-wrap: wrap; gap: 0.1rem 0.9rem; align-items: baseline; }
 .srcline a { color: var(--ink-2); }
 .conf { display: inline-block; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.06em; padding: 0 0.45em; border: 1px solid var(--ink-2); line-height: 1.5; color: var(--ink-2); background: #fff; }
