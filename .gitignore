@@ -1,0 +1,38 @@
+# 生成された HTML（index.html、*/index.html、en/、404.html）と assets/ は
+# Static Web Apps がそのまま配信するので、コミットする。ここには入れない。
+
+# 依存パッケージ（今は使っていないが、将来 npm を使うとき用）
+node_modules/
+
+# ログ
+*.log
+npm-debug.log*
+
+# 一時ファイル・作業用の出力
+*.tmp
+*.bak
+*.swp
+*~
+.cache/
+tmp/
+.playwright-mcp/
+
+# Impeccable（デザイン支援ツール）の作業用データ
+.impeccable/hook.cache.json
+.impeccable/questions/
+
+# 環境変数・秘密情報
+.env
+.env.*
+!.env.example
+
+# OS のファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# エディタ
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.code-workspace

@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<!--
+DESIGN CONTRACT: 特許図面シート (patent drawing sheet)
+Thesis: Shizuoka drawn as a patent drawing. Numbered parts are tied to the text by leader lines. No card grid.
+World: India ink on cool white bond inside one ruled frame. Hatching is the only fill. Carmine ink marks only the part under examination (the venue, hover/focus, :target). Mincho labels, Gothic prose, a numbered parts index.
+First viewport: title block at left, Fig.1 map at right, index below.
+Floor: no eyebrow above headings, no gradient text, no side-stripe borders, contrast 4.5:1 or more, 65-75ch measure, visible focus, one authored motion (leader draw-in, only under prefers-reduced-motion: no-preference).
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>観る｜静岡ガイド（PyCon mini Shizuoka 2027 参加者向け・非公式）</title>
+<meta name="description" content="静岡市は、海から日本平の丘、安倍川の上流の山まで、高低差の大きな町だ。会場から歩いて行ける県庁の21階から、バスで登る日本平、そこからロープウェイで渡る久能山、世界遺産の構成資産になっている三保松原まで、富士山と駿河湾が見える場所を中心に案内する。富士山は雲で見えない日もある。">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ</a>
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="hatch45" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path class="hp" d="M0 0V6"/></pattern>
+    <pattern id="hatchWide" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path class="hp" d="M0 0V9"/></pattern>
+    <pattern id="hatchDense" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path class="hp" d="M0 0V3.2"/></pattern>
+    <pattern id="cross" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path class="hp" d="M0 0V7M0 0H7"/></pattern>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle class="dp" cx="1.5" cy="1.5" r=".8"/><circle class="dp" cx="5" cy="5" r=".8"/></pattern>
+    <pattern id="waves" width="14" height="9" patternUnits="userSpaceOnUse"><path class="hp" d="M0 6 Q3.5 2 7 6 T14 6"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="arrowhead" d="M0 1 L10 5 L0 9 Z"/></marker>
+  </defs>
+</svg>
+<div class="desk"><div class="sheet">
+  <div class="margin"><span><b>静岡ガイド</b> · PyCon mini Shizuoka 2027 非公式</span><span>SHEET 03 / 08</span><span>取得日 2026-12-14</span></div>
+  <div class="frame">
+    <header><nav aria-label="シート索引"><ul class="sheets"><li><a href="../"><span class="n">01</span>静岡</a></li><li><a href="../eat/"><span class="n">02</span>食べる</a></li><li><a href="../see/" aria-current="page"><span class="n">03</span>観る</a></li><li><a href="../history/"><span class="n">04</span>歴史</a></li><li><a href="../culture/"><span class="n">05</span>文化</a></li><li><a href="../plan/"><span class="n">06</span>プラン</a></li><li><a href="../access/"><span class="n">07</span>行き方</a></li><li><a href="../about/"><span class="n">08</span>出典</a></li><li class="langswitch"><a href="../en/see/" lang="en" hreflang="en">English</a></li></ul></nav></header>
+    <main id="main">
+<div class="pagehead">
+  <div><h1>富士山と駿河湾を、高いところから</h1><p class="lead">静岡市は、海から日本平の丘、安倍川の上流の山まで、高低差の大きな町だ。会場から歩いて行ける県庁の21階から、バスで登る日本平、そこからロープウェイで渡る久能山、世界遺産の構成資産になっている三保松原まで、富士山と駿河湾が見える場所を中心に案内する。富士山は雲で見えない日もある。</p></div>
+  <div class="fig-wrap" data-linkgroup><figure>
+  <p class="fig-label">Fig.3</p>
+  <svg class="fig fig-section" viewBox="0 0 1000 440" role="img" aria-labelledby="sec-t sec-d">
+  <title id="sec-t">Fig.3 日本平・久能山・駿河湾の断面の模式図</title>
+  <desc id="sec-d">左の丘の頂上に展望施設、谷をロープウェイが渡って右の久能山の社殿へ。社殿から海へ向かって石段がジグザグに下り、右端は駿河湾。</desc>
+  <rect class="paper" width="1000" height="440"/>
+  <path class="sea-fill" d="M812 380 H1000 V440 H812Z"/>
+  <path class="ground-fill" d="M0 440 L0 245.0 C60 209.0 150 137.0 250 110.0 L300 103.7 L340 110.0 C400 164.0 440 263.0 490 272.0 C540 263.0 580 200.0 610 187.4 L670 185.6 C720 200.0 760 299.0 800 371.0 L812 380 L1000 380 L1000 440 Z"/>
+  <path class="coast" d="M0 245.0 C60 209.0 150 137.0 250 110.0 L300 103.7 L340 110.0 C400 164.0 440 263.0 490 272.0 C540 263.0 580 200.0 610 187.4 L670 185.6 C720 200.0 760 299.0 800 371.0 L812 380 L1000 380"/>
+  <path class="sealevel" d="M0 380 H1000"/>
+  <path class="tower" d="M284 103.7 V75.8 H316 V103.7 M278 75.8 H322 L310 65.0 H290 Z"/>
+  <path class="shrine" d="M622 185.6 V167.6 H668 V185.6 M612 167.6 L645 149.6 L678 167.6 Z"/>
+  <path class="cable" d="M318 93.8 Q470 227.0 612 171.2"/>
+  <rect class="gondola" x="454.5" y="187.8" width="26" height="18"/>
+  <path class="cable" d="M467.5 179.8 V187.8"/>
+  <path class="stair" d="M806 372 L760 352 L790 330 L744 300 L776 276 L724 250 L744 226 L690 206"/>
+  <path class="dim" d="M210 380 V103.7" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <path class="ext" d="M200 103.7 H296"/>
+  <text class="dimtxt" x="196" y="236.0" text-anchor="end">日本平 307 m</text>
+  <path class="dim" d="M880 380 V185.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <path class="ext" d="M672 185.6 H890"/>
+  <text class="dimtxt" x="994" y="167.6" text-anchor="end">久能山 216 m</text>
+  <g class="part flat" data-ref="302"><path class="leader static" d="M300 70.4 L250 40"/><circle class="mark" cx="300" cy="70.4" r="3.5"/><text class="refnum" x="224.4" y="40.6" text-anchor="middle">302</text></g><g class="part flat" data-ref="304"><path class="leader static" d="M400 171.2 L420 70"/><circle class="mark" cx="400" cy="171.2" r="3.5"/><text class="refnum" x="425.8" y="62.3" text-anchor="middle">304</text></g><g class="part flat" data-ref="306"><path class="leader static" d="M645 158.6 L640 70"/><circle class="mark" cx="645" cy="158.6" r="3.5"/><text class="refnum" x="638.3" y="62.0" text-anchor="middle">306</text></g><g class="part flat" data-ref="308"><path class="leader static" d="M760 352 L690 400"/><circle class="mark" cx="760" cy="352" r="3.5"/><text class="refnum" x="665.3" y="420.2" text-anchor="middle">308</text></g><g class="part flat" data-ref="310"><path class="leader static" d="M930 412 L960 330"/><circle class="mark" cx="930" cy="412" r="3.5"/><text class="refnum" x="970.3" y="323.1" text-anchor="middle">310</text></g>
+  <text class="figtxt" x="20" y="428">縦方向を強調。横方向は縮尺どおりでない</text>
+</svg>
+  <figcaption>日本平から久能山、駿河湾への断面の模式図。日本平の標高307 m（静岡県）と久能山の高さ216 m（久能山東照宮）を縦に強調して描いた。日本平と久能山のあいだは歩いて行き来できず、ロープウェイ（1,065 m、約5分）で渡る。海側からは1,159段の石段を登る。横方向は縮尺どおりではない。</figcaption>
+  <ol class="legend fig-legend"><li data-ref="302"><div class="row"><span class="rn">302</span><span class="tx"><span class="nm">日本平の山頂と日本平夢テラス</span></span></div></li><li data-ref="304"><div class="row"><span class="rn">304</span><span class="tx"><span class="nm">日本平ロープウェイ（1,065 m、約5分）</span></span></div></li><li data-ref="306"><div class="row"><span class="rn">306</span><span class="tx"><span class="nm">久能山東照宮（社殿は国宝）</span></span></div></li><li data-ref="308"><div class="row"><span class="rn">308</span><span class="tx"><span class="nm">表参道の石段（1,159段、約20分）</span></span></div></li><li data-ref="310"><div class="row"><span class="rn">310</span><span class="tx"><span class="nm">駿河湾</span></span></div></li></ol>
+</figure></div>
+</div>
+<aside class="note"><h3>2月下旬の見どころと注意</h3><ul><li>富士山は、空気の澄む秋から春がよく見える時期だと、清水港のクルーズの運航会社が案内している。見える確率を示した公式の統計は見つからなかった。日本平夢テラスは公式サイトで24時間のライブカメラを公開しているので、出かける前に見ておける。</li><li>第30回日本平梅まつりは2月13日（土）・14日（日）で、会期の2週間前に終わる。日本平梅園には約350本の梅があり、26日以降に花が残っているかは分からない。久能山の梅林や寒桜は2月ごろが見ごろと東照宮が案内している。</li><li>27日（土）14:30から、IAIスタジアム日本平で清水エスパルスのホームゲームがある（クラブ公式、日程は変わることがある）。午後の清水方面のバスや道路は混む見込み。</li></ul><p class="srcline"><span>出典</span><a class="ext" href="https://www.shimizu-cruise.co.jp/baycruise/" rel="noreferrer">富士山清水みなとクルーズ</a><a class="ext" href="https://nihondaira-yume-terrace.jp/" rel="noreferrer">日本平夢テラス 公式</a><a class="ext" href="https://www.visit-shizuoka.com/event/detail_482.html" rel="noreferrer">日本平梅まつり</a><a class="ext" href="https://www.toshogu.or.jp/" rel="noreferrer">久能山東照宮</a><a class="ext" href="https://www.s-pulse.co.jp/games/2026-27" rel="noreferrer">清水エスパルス 試合日程</a></p></aside>
+
+<div class="filters" data-target="#groups" role="group" aria-label="絞り込み">
+  <div class="fg"><span class="fl">この日が休みのものを隠す</span><button class="btn" type="button" data-filter="day" data-value="d26" aria-pressed="false">金 2/26</button><button class="btn" type="button" data-filter="day" data-value="d27" aria-pressed="false">土 2/27</button><button class="btn" type="button" data-filter="day" data-value="d28" aria-pressed="false">日 2/28</button></div>
+  <div class="fg"><span class="fl">会場からの距離感</span><button class="btn" type="button" data-filter="reach" data-value="walk" aria-pressed="false">徒歩10分圏</button><button class="btn" type="button" data-filter="reach" data-value="town" aria-pressed="false">徒歩10〜20分</button><button class="btn" type="button" data-filter="reach" data-value="bus" aria-pressed="false">電車・バスで30分圏</button><button class="btn" type="button" data-filter="reach" data-value="far" aria-pressed="false">遠方</button></div>
+  <p class="count" role="status" data-tpl="{n}件を表示（全{total}件）">14件を表示（全14件）</p>
+</div>
+<ul class="days-legend" aria-label="印の意味">
+  <li><b>○</b>定休日などに当たらない見込み</li>
+  <li><b>△</b>要確認</li>
+  <li><b>×</b>休みの見込み</li>
+</ul>
+<p class="small muted measure">○△×は、公表されている定休日のルールから2027年2月26日（金）・27日（土・当日）・28日（日）を計算した目安で、実際の営業カレンダーではない。26日は2月の最終平日に当たる。距離感は、会場からの距離にもとづく筆者の分類。</p>
+<div class="groups" id="groups"><section data-group id="fujiview"><h2>富士山を見る</h2><p class="group-lead">会場から歩いて行ける展望ロビーと、広重が描いた峠。日本平と三保松原からも富士山が見える（下の項目）。</p><ol class="entries"><li id="kencho-lobby" class="entry" data-reach="walk" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">10</span>
+  <div class="body">
+    <h3>静岡県庁別館21階 富士山展望ロビー<span class="kana">ふじさんてんぼうろびー</span> <span class="conf ok">確認済み</span></h3>
+    <p>県庁別館の最上階にある無料の展望ロビーで、名前のとおり晴れた日には富士山を望める。会場から最も近い高い場所。県庁は駿府城の三ノ丸の辺りにあり、すぐ北が駿府城公園。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏（会場から直線で約0.3 km）</dd><dt>時間</dt><dd>平日8:30〜18:00、土日祝10:00〜18:00。毎月第3土曜とその翌日の日曜、12月29日〜1月3日は休み。無料</dd><dt>2027年2月</dt><dd>休みは20日（土）・21日（日）で、26〜28日は開いている見込み</dd><dt>場所</dt><dd>葵区追手町9-6。会場から北西へ歩いて約5分</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.pref.shizuoka.jp/kensei/introduction/kenchosha/1002011/1011944.html" rel="noreferrer">静岡県 富士山展望ロビー</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="satta" class="entry" data-reach="far" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">12</span>
+  <div class="body">
+    <h3>薩埵峠<span class="kana">さったとうげ</span> <span class="conf ok">確認済み</span></h3>
+    <p>興津と由比のあいだの峠。展望台から、駿河湾越しの富士山と、眼下を走る東名高速・国道1号・JRが一度に見える。広重の「東海道五十三次 由井 薩埵嶺」に描かれた場所。</p>
+    <dl class="facts"><dt>距離感</dt><dd>遠方（片道30分以上）（会場から直線で約17.8 km）</dd><dt>歩く</dt><dd>JR興津駅から約2.9〜3.4 km（約45〜50分）、JR由比駅から約3.7 km（約50分）</dd><dt>注意</dt><dd>駐車場は展望台に8台ほどで、大型車は入れない。市のページは野生動物への注意を呼びかけている</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_233.html" rel="noreferrer">静岡市観光公式サイト</a><a class="ext" href="https://www.city.shizuoka.lg.jp/s5423/s004423.html" rel="noreferrer">静岡市 薩埵峠</a><a class="ext" href="https://www.city.shizuoka.lg.jp/documents/4320/000690160.pdf" rel="noreferrer">静岡市 薩埵峠ハイキングマップ（PDF）</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li></ol></section>
+<section data-group id="nihondaira"><h2>日本平と久能山（Fig.3）</h2><p class="group-lead">日本平は静岡市と清水のあいだの丘で、国の名勝。山頂までは新静岡や静岡駅からバスで約40〜50分。久能山東照宮へは、ロープウェイで渡る。東照宮の説明は「歴史」の章にある。</p><ol class="entries"><li id="yume-terrace" class="entry" data-reach="far" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">14</span>
+  <div class="body">
+    <h3>日本平夢テラス<span class="kana">にほんだいらゆめてらす</span> <span class="conf ok">確認済み</span></h3>
+    <p>日本平の山頂にある展望施設で、隈研吾建築都市設計事務所の設計、2018年開館。1周約200 mの屋外の展望回廊は無料で、終日歩ける。富士山、駿河湾、静岡の市街、伊豆半島が見える。</p>
+    <dl class="facts"><dt>距離感</dt><dd>遠方（片道30分以上）（会場から直線で約7.3 km）</dd><dt>時間</dt><dd>日〜金は17:00まで、土曜は21:00まで（最終入館は30分前）。毎月第2火曜（祝日の場合は翌平日）と12月26日〜31日は休み</dd><dt>料金</dt><dd>展望施設は2026年10月から一般100円。展望回廊は無料</dd><dt>行き方</dt><dd>JR静岡駅北口のバス乗り場11から日本平線で約40分、「日本平夢テラス入口」下車、徒歩約5分（公式）</dd><dt>2027年2月</dt><dd>27日（土）は21時まで開いている。休館日は9日（火）</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://nihondaira-yume-terrace.jp/" rel="noreferrer">日本平夢テラス 公式</a><a class="ext" href="https://nihondaira-yume-terrace.jp/guide/" rel="noreferrer">日本平夢テラス 利用案内</a><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_329.html" rel="noreferrer">静岡市観光公式サイト</a><a class="ext" href="https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041886/1004975/1021174.html" rel="noreferrer">静岡県 名勝 日本平</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="ropeway" class="entry" data-reach="far" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">16</span>
+  <div class="body">
+    <h3>日本平ロープウェイ<span class="kana">にほんだいらろーぷうぇい</span> <span class="conf check">要確認</span></h3>
+    <p>日本平の山頂と久能山を結ぶロープウェイ。営業キロ1,065 m、約5分で谷を渡る。公式サイトは「日本平と久能山の間は徒歩での往来はできません」と書いている。</p>
+    <dl class="facts"><dt>距離感</dt><dd>遠方（片道30分以上）（会場から直線で約7.1 km）</dd><dt>運賃</dt><dd>大人 往復1,250円・片道700円。久能山東照宮の拝観とのセット券1,950円</dd><dt>運行時間</dt><dd>久能山東照宮のサイトは日本平駅発9:10〜16:45、ロープウェイ公式の時刻表は9:30発からに見え、食い違っている。乗る前に公式で確かめる</dd><dt>注意</dt><dd>2026年12月1日〜21日は設備更新で運休した。震度4以上の地震で止まり、南海トラフ地震臨時情報が出たときは原則運休</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://ropeway.shizutetsu.co.jp/" rel="noreferrer">日本平ロープウェイ 公式</a><a class="ext" href="https://ropeway.shizutetsu.co.jp/information/" rel="noreferrer">日本平ロープウェイ 料金</a><a class="ext" href="https://ropeway.shizutetsu.co.jp/important/20260318/3448/" rel="noreferrer">日本平ロープウェイ 運休のお知らせ</a><a class="ext" href="https://www.toshogu.or.jp/access/" rel="noreferrer">久能山東照宮 アクセス</a><a class="ext" href="https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041886/1004975/1021168.html" rel="noreferrer">静岡県 史跡 久能山</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="ume" class="entry" data-reach="far" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">18</span>
+  <div class="body">
+    <h3>日本平梅園<span class="kana">にほんだいらばいえん</span> <span class="conf ok">確認済み</span></h3>
+    <p>日本平の山頂にある梅園で、約350本の梅がある。梅まつりは2月13日・14日で会期より前だが、梅園そのものはいつでも歩ける。</p>
+    <dl class="facts"><dt>距離感</dt><dd>遠方（片道30分以上）（会場から直線で約7.1 km）</dd><dt>問い合わせ</dt><dd>日本平 久能山観光協会 TEL 054-335-1134</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_292.html" rel="noreferrer">静岡市観光公式サイト</a><a class="ext" href="https://www.visit-shizuoka.com/event/detail_482.html" rel="noreferrer">日本平梅まつり</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="zoo" class="entry" data-reach="bus" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">20</span>
+  <div class="body">
+    <h3>静岡市立日本平動物園<span class="kana">にほんだいらどうぶつえん</span> <span class="conf ok">確認済み</span></h3>
+    <p>日本平のふもとにある市立の動物園。JR東静岡駅からバスで行ける。</p>
+    <dl class="facts"><dt>距離感</dt><dd>電車・バスで30分圏（会場から直線で約4.9 km）</dd><dt>時間</dt><dd>9:00〜16:30（入園16:00まで）。月曜休み（祝日の場合は翌平日）</dd><dt>料金</dt><dd>大人620円、小中学生150円</dd><dt>行き方</dt><dd>静岡駅北口からバス約25分、または東静岡駅南口からバス約10分＋徒歩約5分</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.nhdzoo.jp/sp/info/" rel="noreferrer">日本平動物園 利用案内</a><a class="ext" href="https://www.city.shizuoka.lg.jp/s5984/s005533.html" rel="noreferrer">静岡市 日本平動物園</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li></ol></section>
+<section data-group id="shimizu-miho"><h2>三保と清水港</h2><p class="group-lead">清水駅か新清水駅から、バスか水上バスで。清水港は、明治に開港した茶の輸出の港で、いまは冷凍まぐろの港でもある（「食べる」の章）。</p><ol class="entries"><li id="miho" class="entry" data-reach="far" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">22</span>
+  <div class="body">
+    <h3>三保松原（神の道・羽衣の松）<span class="kana">みほのまつばら</span> <span class="conf ok">確認済み</span></h3>
+    <p>約3万本の松が続く海岸で、市の観光サイトは大正時代に指定された「日本初の名勝」と紹介している。2013年に世界文化遺産「富士山」の構成資産になった。天女の羽衣伝説の舞台で、御穂神社から羽衣の松まで、松並木の木道「神の道」が約500 m続く。いつでも無料で歩ける。</p>
+    <dl class="facts"><dt>距離感</dt><dd>遠方（片道30分以上）（会場から直線で約12.6 km）</dd><dt>行き方</dt><dd>JR清水駅か新清水駅から三保山の手線のバスで約25分、「三保松原入口」下車、徒歩約15分。土日祝は「世界遺産三保松原」バス停から徒歩約5分（みほしるべの案内）</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_255.html" rel="noreferrer">静岡市観光公式サイト</a><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_409.html" rel="noreferrer">静岡市観光公式サイト 神の道</a><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_326.html" rel="noreferrer">静岡市観光公式サイト 羽衣の松</a><a class="ext" href="https://www.pref.shizuoka.jp/kankosports/kanko/mtfuji/1002809/1002802/1020132.html" rel="noreferrer">静岡県 三保松原</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="mihoshirube" class="entry" data-reach="far" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">24</span>
+  <div class="body">
+    <h3>みほしるべ（静岡市三保松原文化創造センター）<span class="kana">みほしるべ</span> <span class="conf ok">確認済み</span></h3>
+    <p>三保松原の入口にある市の施設で、2019年開館。展示室、映像シアター、足湯、屋上テラスがあり、入館は無料。観光案内所も兼ねる。</p>
+    <dl class="facts"><dt>距離感</dt><dd>遠方（片道30分以上）（会場から直線で約12.6 km）</dd><dt>時間</dt><dd>9:00〜16:30、年中無休。TEL 054-340-2100</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://miho-no-matsubara.jp/center" rel="noreferrer">みほしるべ 公式</a><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_537.html" rel="noreferrer">静岡市観光公式サイト</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="dreamplaza" class="entry" data-reach="far" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">26</span>
+  <div class="body">
+    <h3>エスパルスドリームプラザ<span class="kana">えすぱるすどりーむぷらざ</span> <span class="conf check">要確認</span></h3>
+    <p>清水港に面した商業施設で、約70店が入る。清水すし横丁、駿河みやげ横丁、観覧車がある。3階に、ちびまる子ちゃんランドがある（「文化」の章）。</p>
+    <dl class="facts"><dt>距離感</dt><dd>遠方（片道30分以上）（会場から直線で約10.5 km）</dd><dt>時間</dt><dd>物販10:00〜20:00、飲食11:00〜21:00（店により異なる）。定休日は公式に記載がない</dd><dt>行き方</dt><dd>JR清水駅か新清水駅から三保山の手線のバスで「波止場」下車、徒歩1分</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.dream-plaza.co.jp/about/" rel="noreferrer">エスパルスドリームプラザ 公式</a><a class="ext" href="https://www.dream-plaza.co.jp/access/" rel="noreferrer">エスパルスドリームプラザ アクセス</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="cruise" class="entry" data-reach="far" data-d26="q" data-d27="q" data-d28="q">
+  <span class="rn" aria-hidden="true">28</span>
+  <div class="body">
+    <h3>清水港の水上バスとクルーズ<span class="kana">しみずこう すいじょうばす</span> <span class="conf check">要確認</span></h3>
+    <p>水上バス「三保羽衣ライン」は、日の出（ドリームプラザ）から江尻（JR清水駅の東口側、河岸の市）、三保を回る。江尻から三保まで約15分。ほかに、日の出から40分の「富士山清水みなとクルーズ」がある。</p>
+    <dl class="facts"><dt>距離感</dt><dd>遠方（片道30分以上）（会場から直線で約10.7 km）</dd><dt>水上バス</dt><dd>1区間 大人1,000円、1周1,800円。2026年4月改定の時刻表では1日7便、江尻発は10:15〜16:15の毎時15分</dd><dt>クルーズ</dt><dd>日の出発11:30・13:00・14:00・15:00、約40分、大人2,000円</dd><dt>注意</dt><dd>天候で運休や変更がある。運航状況は公式で確かめる。TEL 054-353-2222</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.shimizu-cruise.co.jp/waterbus/" rel="noreferrer">清水港 水上バス</a><a class="ext" href="https://www.shimizu-cruise.co.jp/fare/" rel="noreferrer">清水港 運賃</a><a class="ext" href="https://www.shimizu-cruise.co.jp/baycruise/" rel="noreferrer">富士山清水みなとクルーズ</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day q" role="img" aria-label="2月26日（金）: 要確認"><span class="dn">26 金</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="2月27日（土）: 要確認"><span class="dn">27 土</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="2月28日（日）: 要確認"><span class="dn">28 日</span><span class="ds">△</span></span></div>
+</li></ol></section>
+<section data-group id="town"><h2>街なかの美術館と山</h2><p class="group-lead">会場から歩けるか、静鉄で数駅のところ。雨の日にも向く。</p><ol class="entries"><li id="shizubi" class="entry" data-reach="walk" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">30</span>
+  <div class="body">
+    <h3>静岡市美術館<span class="kana">しずおかしびじゅつかん</span> <span class="conf ok">確認済み</span></h3>
+    <p>JR静岡駅の北口、葵タワーの3階にある美術館。2027年1月23日から3月28日まで「竹久夢二 時代を創る表現者」展を開く（約500点、2月16日から後期）。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏（会場から直線で約0.3 km）</dd><dt>時間</dt><dd>10:00〜19:00（入場は30分前まで）。月曜休み（祝日の場合は翌日）</dd><dt>料金</dt><dd>夢二展 一般1,600円（前売・団体1,400円）、大高生・70歳以上1,200円、中学生以下無料</dd><dt>行き方</dt><dd>JR静岡駅北口から地下道で約3分</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://shizubi.jp/museum_guide/about/" rel="noreferrer">静岡市美術館 利用案内</a><a class="ext" href="https://shizubi.jp/exhibition/20270123_takehisayumeji/270123_01.php" rel="noreferrer">静岡市美術館 竹久夢二展</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="spmoa" class="entry" data-reach="bus" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">32</span>
+  <div class="body">
+    <h3>静岡県立美術館（ロダン館）<span class="kana">しずおかけんりつびじゅつかん</span> <span class="conf ok">確認済み</span></h3>
+    <p>草薙の丘にある県立の美術館で、ロダンの彫刻を集めたロダン館がある。2027年1月23日から3月28日まで、開館40周年記念展「おかげさまで展」を開く。</p>
+    <dl class="facts"><dt>距離感</dt><dd>電車・バスで30分圏（会場から直線で約5.7 km）</dd><dt>時間</dt><dd>10:00〜17:30（入場17:00まで）。月曜休み（祝日の場合は翌日）</dd><dt>料金</dt><dd>企画展 一般1,200円、大学生以下無料。収蔵品展500円。ロダン館は観覧料に含まれる</dd><dt>行き方</dt><dd>静鉄の県立美術館前駅から</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.spmoa.shizuoka.shizuoka.jp/" rel="noreferrer">静岡県立美術館 公式</a><a class="ext" href="https://www.spmoa.shizuoka.shizuoka.jp/guide/" rel="noreferrer">静岡県立美術館 利用案内</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="shizuhata" class="entry" data-reach="town" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">34</span>
+  <div class="body">
+    <h3>賤機山<span class="kana">しずはたやま</span> <span class="conf ok">確認済み</span></h3>
+    <p>静岡浅間神社の裏にある山で、賤機山公園の最高地点は231 m。市街地と駿河湾を見下ろす。浅間神社のそばには、国の史跡の賤機山古墳がある。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10〜20分（会場から直線で約1.6 km）</dd><dt>行き方</dt><dd>静岡浅間神社から登る（「歴史」の章）。古墳は「赤鳥居前」バス停から徒歩3分</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_331.html" rel="noreferrer">静岡市観光公式サイト</a><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_369.html" rel="noreferrer">静岡市観光公式サイト 賤機山古墳</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="rukuru" class="entry" data-reach="walk" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">36</span>
+  <div class="body">
+    <h3>静岡科学館 る・く・る<span class="kana">しずおかかがくかん るくる</span> <span class="conf check">要確認</span></h3>
+    <p>JR静岡駅南口のエスパティオ8〜10階にある科学館。28日（日）に「わくわく科学工作」がある。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏（会場から直線で約0.6 km）</dd><dt>時間</dt><dd>9:30〜17:00（入館16:30まで）。月曜休み（祝日の場合は翌日）</dd><dt>料金</dt><dd>入館料は公式で確認できなかった</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.rukuru.jp/" rel="noreferrer">静岡科学館 る・く・る</a><a class="ext" href="https://www.scpf.shizuoka-city.or.jp/shisetsu/shisetsu06/" rel="noreferrer">静岡市文化振興財団 る・く・る</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li></ol></section></div>
+    </main>
+    <nav class="pager" aria-label="前後のシート"><a class="prev" href="../eat/"><span class="pl">前のシート</span><span class="pt">食べる</span></a><a class="next" href="../history/"><span class="pl">次のシート</span><span class="pt">歴史</span></a></nav>
+    <footer class="colophon">
+  <p>PyCon mini Shizuoka 2027 参加者のための、ボランティアによる非公式の静岡案内。営業時間・料金・運行・休館は2026-12-14（2026年12月14日）時点の情報で、2027年2月までに変わることがある。出発前に各項目の出典で確かめてほしい。</p>
+  <p><a class="ext" href="https://shizuoka.pycon.jp/2027" rel="noreferrer">PyCon mini Shizuoka 2027 公式サイト</a><br>
+  <a href="../about/#sources">出典の一覧</a></p>
+</footer>
+  </div>
+</div></div>
+</body>
+</html>

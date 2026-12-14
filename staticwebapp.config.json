@@ -1,0 +1,19 @@
+{
+  "routes": [
+    { "route": "/tools/*", "statusCode": 404 },
+    { "route": "/.impeccable/*", "statusCode": 404 },
+    { "route": "/PRODUCT.md", "statusCode": 404 },
+    { "route": "/DESIGN.md", "statusCode": 404 },
+    { "route": "/DESIGN.json", "statusCode": 404 },
+    { "route": "/README.md", "statusCode": 404 }
+  ],
+  "responseOverrides": {
+    "404": { "rewrite": "/404.html" }
+  },
+  "globalHeaders": {
+    "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "no-referrer",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()"
+  }
+}

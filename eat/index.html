@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<!--
+DESIGN CONTRACT: 特許図面シート (patent drawing sheet)
+Thesis: Shizuoka drawn as a patent drawing. Numbered parts are tied to the text by leader lines. No card grid.
+World: India ink on cool white bond inside one ruled frame. Hatching is the only fill. Carmine ink marks only the part under examination (the venue, hover/focus, :target). Mincho labels, Gothic prose, a numbered parts index.
+First viewport: title block at left, Fig.1 map at right, index below.
+Floor: no eyebrow above headings, no gradient text, no side-stripe borders, contrast 4.5:1 or more, 65-75ch measure, visible focus, one authored motion (leader draw-in, only under prefers-reduced-motion: no-preference).
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>食べる｜静岡ガイド（PyCon mini Shizuoka 2027 参加者向け・非公式）</title>
+<meta name="description" content="2027年2月26日（金）から28日（日）まで、会場から歩いて数分の青葉シンボルロードで「静岡おでん祭2027」が開かれる。カンファレンスの週末は、ちょうど静岡おでんの週末になる。この章では、おでん、会場と駅の周りの店、少し足をのばして食べる名物、名物の基本、おみやげの順に案内する。2月下旬は生しらすが禁漁期間で、桜え">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ</a>
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="hatch45" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path class="hp" d="M0 0V6"/></pattern>
+    <pattern id="hatchWide" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path class="hp" d="M0 0V9"/></pattern>
+    <pattern id="hatchDense" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path class="hp" d="M0 0V3.2"/></pattern>
+    <pattern id="cross" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path class="hp" d="M0 0V7M0 0H7"/></pattern>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle class="dp" cx="1.5" cy="1.5" r=".8"/><circle class="dp" cx="5" cy="5" r=".8"/></pattern>
+    <pattern id="waves" width="14" height="9" patternUnits="userSpaceOnUse"><path class="hp" d="M0 6 Q3.5 2 7 6 T14 6"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="arrowhead" d="M0 1 L10 5 L0 9 Z"/></marker>
+  </defs>
+</svg>
+<div class="desk"><div class="sheet">
+  <div class="margin"><span><b>静岡ガイド</b> · PyCon mini Shizuoka 2027 非公式</span><span>SHEET 02 / 08</span><span>取得日 2026-12-14</span></div>
+  <div class="frame">
+    <header><nav aria-label="シート索引"><ul class="sheets"><li><a href="../"><span class="n">01</span>静岡</a></li><li><a href="../eat/" aria-current="page"><span class="n">02</span>食べる</a></li><li><a href="../see/"><span class="n">03</span>観る</a></li><li><a href="../history/"><span class="n">04</span>歴史</a></li><li><a href="../culture/"><span class="n">05</span>文化</a></li><li><a href="../plan/"><span class="n">06</span>プラン</a></li><li><a href="../access/"><span class="n">07</span>行き方</a></li><li><a href="../about/"><span class="n">08</span>出典</a></li><li class="langswitch"><a href="../en/eat/" lang="en" hreflang="en">English</a></li></ul></nav></header>
+    <main id="main">
+<div class="pagehead">
+  <div><h1>おでんの週末に、静岡で食べる</h1><p class="lead">2027年2月26日（金）から28日（日）まで、会場から歩いて数分の青葉シンボルロードで「静岡おでん祭2027」が開かれる。カンファレンスの週末は、ちょうど静岡おでんの週末になる。この章では、おでん、会場と駅の周りの店、少し足をのばして食べる名物、名物の基本、おみやげの順に案内する。2月下旬は生しらすが禁漁期間で、桜えびも漁期の外。そのかわり、久能の石垣いちごが旬を迎える。</p><p class="small muted measure">「筆者の選」は、筆者が静岡に来ると必ず寄る店。ほかの店・施設は、公式サイトや市・県・国の公式ページで確かめられたものだけを載せた。「初めてなら」の料理は、公式の紹介にある料理からの提案。</p></div>
+  <div class="fig-wrap" data-linkgroup><figure>
+  <p class="fig-label">Fig.2</p>
+  <svg class="fig fig-oden" viewBox="0 0 600 340" role="img" aria-labelledby="od-t od-d">
+  <title id="od-t">Fig.2 静岡おでんの模式図</title>
+  <desc id="od-d">左に鍋の断面。黒いつゆに串が立ち、黒はんぺんと牛すじが刺さっている。右は皿に取った串で、上からだし粉と青のりをかける。</desc>
+  <rect class="paper" width="600" height="340"/>
+  <defs><clipPath id="potclip"><path d="M40 196 L330 196 L314 300 L56 300 Z"/></clipPath></defs>
+  <path class="skewer" d="M112 316 L136 70"/>
+  <path class="skewer" d="M232 316 L222 58"/>
+  <path class="hanpen" d="M100 150 A44 44 0 0 1 176 112 Z"/>
+  <path class="hanpen-tex" d="M106 146 A38 38 0 0 1 170 114 Z"/>
+  <path class="suji" d="M196 92 q14 -14 28 0 t28 0 l-2 18 q-14 -12 -26 0 t-28 0 Z"/>
+  <path class="suji" d="M198 132 q14 -14 28 0 t26 0 l-2 18 q-12 -12 -26 0 t-28 0 Z"/>
+  <g clip-path="url(#potclip)"><rect class="broth" x="30" y="212" width="310" height="100"/></g>
+  <path class="brothline" d="M44 212 H326"/>
+  <path class="pot" d="M28 190 H342 M40 196 L56 300 H314 L330 196"/>
+  <path class="pot" d="M28 190 v-10 M342 190 v-10"/>
+  <ellipse class="dish" cx="470" cy="262" rx="104" ry="26"/>
+  <ellipse class="dish-in" cx="470" cy="258" rx="76" ry="15"/>
+  <path class="skewer" d="M386 250 L560 238"/>
+  <path class="hanpen" d="M420 250 A28 28 0 0 1 472 247 Z"/>
+  <path class="suji" d="M486 240 q10 -10 20 0 t20 0 l-1 12 q-10 -8 -19 0 t-20 0 Z"/>
+  <path class="powder" d="M410 206 q60 -26 130 0 l-10 34 q-54 -12 -110 0 Z"/>
+  <path class="ln" d="M470 150 V188" marker-end="url(#arrow)"/>
+  <text class="figtxt" x="470" y="138" text-anchor="middle">だし粉・青のり</text>
+  <g class="part flat" data-ref="202"><path class="leader static" d="M127 166 L70 60"/><circle class="mark" cx="127" cy="166" r="3.5"/><text class="refnum" x="55.8" y="54.1" text-anchor="middle">202</text></g><g class="part flat" data-ref="204"><path class="leader static" d="M140 132 L70 110"/><circle class="mark" cx="140" cy="132" r="3.5"/><text class="refnum" x="41.4" y="114.6" text-anchor="middle">204</text></g><g class="part flat" data-ref="206"><path class="leader static" d="M240 140 L300 104"/><circle class="mark" cx="240" cy="140" r="3.5"/><text class="refnum" x="325.7" y="104.7" text-anchor="middle">206</text></g><g class="part flat" data-ref="208"><path class="leader static" d="M250 262 L362 300"/><circle class="mark" cx="250" cy="262" r="3.5"/><text class="refnum" x="390.4" y="315.8" text-anchor="middle">208</text></g><g class="part flat" data-ref="210"><path class="leader static" d="M490 222 L530 170"/><circle class="mark" cx="490" cy="222" r="3.5"/><text class="refnum" x="548.3" y="165.7" text-anchor="middle">210</text></g>
+</svg>
+  <figcaption>静岡おでんの模式図。農林水産省と静岡おでん祭公式の説明（具はすべて串に刺す、牛すじでだしをとった黒いつゆで煮る、食べるときに青のりとだし粉をかける）を図にした。具の種類と形は店によって違う。</figcaption>
+  <ol class="legend fig-legend"><li data-ref="202"><div class="row"><span class="rn">202</span><span class="tx"><span class="nm">串（具はすべて串に刺す）</span></span></div></li><li data-ref="204"><div class="row"><span class="rn">204</span><span class="tx"><span class="nm">黒はんぺん</span></span></div></li><li data-ref="206"><div class="row"><span class="rn">206</span><span class="tx"><span class="nm">牛すじ</span></span></div></li><li data-ref="208"><div class="row"><span class="rn">208</span><span class="tx"><span class="nm">黒いつゆ（牛すじのだし）</span></span></div></li><li data-ref="210"><div class="row"><span class="rn">210</span><span class="tx"><span class="nm">だし粉と青のり</span></span></div></li></ol>
+</figure></div>
+</div>
+<aside class="note"><h3>2月下旬の旬と、先に知っておくこと</h3><ul><li>静岡おでん祭2027は、2月26日（金）16:00〜21:00（一部店舗を除く）、27日（土）10:00〜21:00、28日（日）10:00〜18:00。会場は葵区役所前の青葉シンボルロードで、駐車場はない（2026年12月時点の公式発表）。</li><li>生しらすは食べられない時期。静岡市の公式ページは、しらすの禁漁期間を1月15日〜3月20日としている。釜揚げやゆでしらすは別に扱われる。</li><li>桜えびの漁期は、春漁が3月中旬〜6月初旬、秋漁が10月下旬〜12月下旬（由比港漁協）。2月は漁がなく、冷凍・釜揚げ・素干しやかき揚げで味わう。</li><li>久能の石垣いちごは、いちご狩りが例年12月頃〜5月頃で、1〜2月がおいしい時期とされる（静岡市）。</li><li>日曜休みの店が多い。2月28日（日）は、三河屋や青葉横丁の多くの店が閉まる見込み。おでんを店で食べるなら、金曜か土曜の夜が確実。</li></ul><p class="srcline"><span>出典</span><a class="ext" href="https://odenfair.com/" rel="noreferrer">静岡おでん祭 公式</a><a class="ext" href="https://www.city.shizuoka.lg.jp/s2473/s005021.html" rel="noreferrer">静岡市 しらすの禁漁期間</a><a class="ext" href="https://www.yuikou.jp/sachi/sakuraebi/" rel="noreferrer">由比港漁協 桜えび</a><a class="ext" href="https://www.city.shizuoka.lg.jp/s5984/s005520.html" rel="noreferrer">静岡市 久能いちご海岸通り</a></p></aside>
+
+<div class="filters" data-target="#groups" role="group" aria-label="絞り込み">
+  <div class="fg"><span class="fl">この日が休みのものを隠す</span><button class="btn" type="button" data-filter="day" data-value="d26" aria-pressed="false">金 2/26</button><button class="btn" type="button" data-filter="day" data-value="d27" aria-pressed="false">土 2/27</button><button class="btn" type="button" data-filter="day" data-value="d28" aria-pressed="false">日 2/28</button></div>
+  <div class="fg"><span class="fl">会場からの距離感</span><button class="btn" type="button" data-filter="reach" data-value="walk" aria-pressed="false">徒歩10分圏</button><button class="btn" type="button" data-filter="reach" data-value="town" aria-pressed="false">徒歩10〜20分</button><button class="btn" type="button" data-filter="reach" data-value="bus" aria-pressed="false">電車・バスで30分圏</button><button class="btn" type="button" data-filter="reach" data-value="far" aria-pressed="false">遠方</button></div>
+  <p class="count" role="status" data-tpl="{n}件を表示（全{total}件）">33件を表示（全33件）</p>
+</div>
+<ul class="days-legend" aria-label="印の意味">
+  <li><b>○</b>定休日などに当たらない見込み</li>
+  <li><b>△</b>要確認</li>
+  <li><b>×</b>休みの見込み</li>
+</ul>
+<p class="small muted measure">○△×は、公表されている定休日のルールから2027年2月26日（金）・27日（土・当日）・28日（日）を計算した目安で、実際の営業カレンダーではない。26日は2月の最終平日に当たる。距離感は、会場からの距離にもとづく筆者の分類。</p>
+<div class="groups" id="groups"><section data-group id="oden"><h2>静岡おでん</h2><p class="group-lead">黒いつゆ、串、青のりとだし粉。会場から歩ける範囲に、祭りの会場と、おでん屋の集まる横丁がある。</p><ol class="entries"><li id="odenfair" class="entry" data-reach="walk" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">10</span>
+  <div class="body">
+    <h3>静岡おでん祭2027<span class="kana">しずおかおでんまつり</span> <span class="conf ok">確認済み</span></h3>
+    <p>静岡おでんの会や静岡商工会議所などでつくる実行委員会が主催する祭り。会期がカンファレンスの前日から翌日までの3日間と重なる。静岡おでんの店が集まり、屋外で食べ比べができる。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏（会場から直線で約0.2 km）</dd><dt>会期</dt><dd>2/26（金）16:00〜21:00（一部店舗を除く）、2/27（土）10:00〜21:00、2/28（日）10:00〜18:00</dd><dt>場所</dt><dd>葵区役所前の青葉シンボルロード。JR静岡駅から徒歩約10分、新静岡駅から徒歩約7分（公式）。駐車場なし</dd><dt>注意</dt><dd>2026年12月時点の発表。出店や時間は変わることがある。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://odenfair.com/" rel="noreferrer">静岡おでん祭 公式</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="aoba" class="entry" data-reach="walk" data-d26="q" data-d27="q" data-d28="x">
+  <span class="rn" aria-hidden="true">12</span>
+  <div class="body">
+    <h3>青葉おでん街（青葉横丁）<span class="kana">あおばよこちょう</span> <span class="conf check">要確認</span></h3>
+    <p>市の観光公式サイトが静岡おでんの名所として紹介する横丁。小さなおでん屋が並ぶ。営業時間と定休日は店ごとに違う。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏（会場から直線で約0.6 km）</dd><dt>時間</dt><dd>17:00ごろから、日曜休みの店が多い（市の東海道ガイドの記載。店により異なる）</dd><dt>行き方</dt><dd>JR静岡駅から徒歩約15分（市観光サイト）。葵区常磐町</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_463.html" rel="noreferrer">静岡市観光公式サイト</a><a class="ext" href="https://shizuoka.tokaido-guide.jp/location/51?locale=ja" rel="noreferrer">静岡市 東海道ガイド 青葉横丁</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day q" role="img" aria-label="2月26日（金）: 要確認"><span class="dn">26 金</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="2月27日（土）: 要確認"><span class="dn">27 土</span><span class="ds">△</span></span><span class="day x" role="img" aria-label="2月28日（日）: 休みの見込み"><span class="dn">28 日</span><span class="ds"></span></span></div>
+</li>
+<li id="mikawaya" class="entry" data-reach="walk" data-d26="o" data-d27="o" data-d28="x">
+  <span class="rn" aria-hidden="true">14</span>
+  <div class="body">
+    <h3>三河屋<span class="kana">みかわや</span> <span class="conf check">要確認</span></h3>
+    <p>青葉横丁の中にある、昭和23年創業の静岡おでんの店。おでんのほか、炭火焼やフライ（れんこん、黒はんぺん）がある。13席で、店内は禁煙。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏（会場から直線で約0.5 km）</dd><dt>時間</dt><dd>17:00〜22:00。日曜休み（日・月の連休がある月もある）</dd><dt>入店</dt><dd>17:00・18:45・20:20の入れ替え制で、原則予約不可。小学生以下は入店できない</dd><dt>行き方</dt><dd>JR静岡駅北口・新静岡駅から徒歩10分（公式）。葵区常磐町1-8-7、TEL 054-253-3836</dd><dt>2027年2月</dt><dd>28日（日）は休み。2月の営業カレンダーは公式サイトで確認する。</dd><dt>初めてなら</dt><dd>黒はんぺんのフライと、おでんの盛り合わせ。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="http://www.oden-mikawaya.com/" rel="noreferrer">三河屋 公式</a><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_52.html" rel="noreferrer">静岡市観光公式サイト</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day x" role="img" aria-label="2月28日（日）: 休みの見込み"><span class="dn">28 日</span><span class="ds"></span></span></div>
+</li>
+<li id="ogawa" class="entry" data-reach="town" data-d26="q" data-d27="q" data-d28="q">
+  <span class="rn" aria-hidden="true">16</span>
+  <div class="body">
+    <h3>おでん おがわ<span class="kana">おでん おがわ</span> <span class="conf check">要確認</span></h3>
+    <p>駄菓子屋のような店構えでおでんを出す店。静岡おでんは大正時代に駄菓子屋で売られていたのが始まりとされ、その形を今に伝える（市観光サイトの紹介）。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10〜20分（会場から直線で約0.9 km）</dd><dt>時間</dt><dd>ネタがなくなり次第終了。定休日は公式に記載がない</dd><dt>場所</dt><dd>葵区馬場町38、TEL 054-252-2548。浅間神社の方面</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_58.html" rel="noreferrer">静岡市観光公式サイト</a><a class="ext" href="https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/36_16_shizuoka.html" rel="noreferrer">農林水産省 うちの郷土料理「静岡おでん」</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day q" role="img" aria-label="2月26日（金）: 要確認"><span class="dn">26 金</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="2月27日（土）: 要確認"><span class="dn">27 土</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="2月28日（日）: 要確認"><span class="dn">28 日</span><span class="ds">△</span></span></div>
+</li></ol></section>
+<section data-group id="near"><h2>会場と駅の周り</h2><p class="group-lead">昼休みや懇親会の前後に寄れる範囲。会場は新静岡駅の隣で、JR静岡駅の北口側にある。</p><ol class="entries"><li id="togakushi" class="entry" data-reach="walk" data-d26="q" data-d27="q" data-d28="q">
+  <span class="rn" aria-hidden="true">18</span>
+  <div class="body">
+    <h3>戸隠（呉服町）<span class="kana">とがくし</span> <span class="pick">筆者の選</span><span class="conf check">要確認</span></h3>
+    <p>静岡伊勢丹の近く、呉服町通りから一本入った路地にある、そばとうどんの店。筆者が静岡に来ると必ず寄る。会場から歩いて行ける。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏（会場から直線で約0.4 km）</dd><dt>場所</dt><dd>葵区呉服町2-2-19、TEL 054-255-6750（食べログの掲載）。食べログの表記は「伊勢丹のそば」</dd><dt>時間</dt><dd>食べログに営業時間と定休日の掲載がない。行く前に電話で確かめる</dd><dt>支払い</dt><dd>カード・電子マネーは不可、QRコード決済は可（食べログの掲載）。全席禁煙</dd><dt>見分け方</dt><dd>市内には「戸隠」を名乗るそば屋がほかにもあると口コミにある。住所で確かめる</dd><dt>食べログ</dt><dd>3.28（口コミ41件）／予算（口コミ集計）昼 ¥1,000～1,999、夜 —</dd><dt>口コミの傾向</dt><dd>大根おろしと薬味をのせた冷たいそば「磯おろし」と、その天ぷらのせ・梅・なめこ・納豆などの変化形を頼む人が多い。席は多くなく、昼どきは満席や相席になることがあり、14時過ぎは空いていたという声がある。出てくるのが早いという声もある。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2201/A220101/22006545/" rel="noreferrer">食べログ</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day q" role="img" aria-label="2月26日（金）: 要確認"><span class="dn">26 金</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="2月27日（土）: 要確認"><span class="dn">27 土</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="2月28日（日）: 要確認"><span class="dn">28 日</span><span class="ds">△</span></span></div>
+</li>
+<li id="cenova" class="entry" data-reach="walk" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">20</span>
+  <div class="body">
+    <h3>新静岡セノバ（レストラン）<span class="kana">しんしずおかせのば</span> <span class="conf ok">確認済み</span></h3>
+    <p>静鉄の新静岡駅に直結する商業施設で、会場のすぐ隣。昼休みが短いときに使いやすい。5階にレストランが集まる。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏（会場から直線で約0.1 km）</dd><dt>時間</dt><dd>10:00〜20:00（一部店舗を除く）。5階のレストランはおおむね11:00〜21:00または22:00</dd><dt>場所</dt><dd>葵区鷹匠1-1-1</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.cenova.jp/shop/gourmet/shoplist02.jsp" rel="noreferrer">新静岡セノバ レストラン一覧</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="issa" class="entry" data-reach="walk" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">22</span>
+  <div class="body">
+    <h3>しずチカ茶店「一茶」<span class="kana">しずちかちゃみせ いっさ</span> <span class="conf ok">確認済み</span></h3>
+    <p>JR静岡駅北口の地下広場にある、静岡茶商工業協同組合の茶店。多くの銘柄から選んだ静岡茶を、その場で淹れてもらって飲める。持ち帰りの緑茶割りもある。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏（会場から直線で約0.3 km）</dd><dt>時間</dt><dd>10:00〜19:00（LO 18:30）。水曜休み（祝日の場合は翌営業日）、年末年始休み</dd><dt>場所</dt><dd>北口地下道から約1分。葵区黒金町49-1、TEL 054-253-0030</dd><dt>初めてなら</dt><dd>茶葉を選んで、その場で淹れた一杯。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_310.html" rel="noreferrer">静岡市観光公式サイト</a><a class="ext" href="https://www.ochanomachi-shizuokashi.jp/recommend/8004.html" rel="noreferrer">お茶のまち静岡市 一茶</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="kimikura" class="entry" data-reach="walk" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">24</span>
+  <div class="body">
+    <h3>日本茶きみくら茶寮 ASTY静岡店<span class="kana">にほんちゃきみくらさりょう</span> <span class="conf ok">確認済み</span></h3>
+    <p>静岡駅の駅ビルASTY静岡にある日本茶のカフェ。静岡抹茶のパフェや、お茶を使った御膳がある。25席。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏（会場から直線で約0.4 km）</dd><dt>時間</dt><dd>10:00〜21:00（LO 20:15）。休みは施設に準じる</dd><dt>場所</dt><dd>ASTY静岡（葵区黒金町47）、TEL 054-266-7750</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.ochanomachi-shizuokashi.jp/recommend/18285.html" rel="noreferrer">お茶のまち静岡市 きみくら茶寮</a><a class="ext" href="https://kimikura.jp/" rel="noreferrer">きみくら 公式</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="kinzaburo" class="entry" data-reach="town" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">26</span>
+  <div class="body">
+    <h3>茶町KINZABURO<span class="kana">ちゃまち きんざぶろう</span> <span class="conf ok">確認済み</span></h3>
+    <p>製茶問屋の集まる茶町にある、お茶の店とカフェ。11種のお茶と菓子でブレンドティーをつくる体験ができ、英語での対応もできる。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10〜20分（会場から直線で約1.2 km）</dd><dt>時間</dt><dd>平日・土曜9:30〜18:00（2階カフェは17:00まで）、日祝10:00〜17:00。水曜休み</dd><dt>場所</dt><dd>JR静岡駅から徒歩約20分（約2 km、公式）。葵区土太夫町27、TEL 054-252-2476。体験の予約は平日に電話で</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_402.html" rel="noreferrer">静岡市観光公式サイト</a><a class="ext" href="https://www.ochanomachi-shizuokashi.jp/efforts/teaseller/" rel="noreferrer">お茶のまち静岡市 茶商</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="hitoyado" class="entry" data-reach="town" data-d26="q" data-d27="q" data-d28="q">
+  <span class="rn" aria-hidden="true">28</span>
+  <div class="body">
+    <h3>静岡醸造 人宿タップルーム<span class="kana">しずおかじょうぞう ひとやど</span> <span class="conf check">要確認</span></h3>
+    <p>静岡市内で醸造するクラフトビールを、醸造所の直営で出す店。ケバブや静岡産のつまみがあり、持ち帰りもできる。懇親会の前後に寄れる距離。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10〜20分（会場から直線で約0.8 km）</dd><dt>時間</dt><dd>公式ページで営業時間と定休日を確認できなかった。行く前に確かめる</dd><dt>場所</dt><dd>JR静岡駅北口から徒歩約20分（市観光サイト）。葵区人宿町2-3-2 人宿町マート1階</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_457.html" rel="noreferrer">静岡市観光公式サイト</a><a class="ext" href="https://shizuokabrewing.com/3" rel="noreferrer">静岡醸造 公式</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day q" role="img" aria-label="2月26日（金）: 要確認"><span class="dn">26 金</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="2月27日（土）: 要確認"><span class="dn">27 土</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="2月28日（日）: 要確認"><span class="dn">28 日</span><span class="ds">△</span></span></div>
+</li></ol></section>
+<section data-group id="trip"><h2>名物を食べに出かける</h2><p class="group-lead">日曜や前日に、電車やバスで出かけて食べるもの。丸子のとろろ汁、清水のまぐろ、久能のいちご、由比の桜えび。</p><ol class="entries"><li id="chojiya" class="entry" data-reach="bus" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">30</span>
+  <div class="body">
+    <h3>丁子屋（丸子）<span class="kana">ちょうじや</span> <span class="conf ok">確認済み</span></h3>
+    <p>東海道の丸子宿で、慶長元年（1596）創業のとろろ汁の店。自然薯をすりおろし、だしと味噌でのばして麦飯にかける。広重の「東海道五十三次 丸子」にも描かれた名物で、歴史の章の丸子宿とあわせて訪ねたい。</p>
+    <dl class="facts"><dt>距離感</dt><dd>電車・バスで30分圏（会場から直線で約5.2 km）</dd><dt>時間</dt><dd>平日11:00〜14:00。土日祝11:00〜15:00（LO）と16:30〜19:00（LO）。木曜休み（月末の週は水・木連休）</dd><dt>行き方</dt><dd>JR静岡駅からバスで「丸子橋入口」下車、徒歩1分（公式）。受付はタブレットで、予約は原則不可</dd><dt>2027年2月</dt><dd>26日（金）は平日の時間、27日・28日は土日の時間。2月のカレンダーは公式で確認する。</dd><dt>初めてなら</dt><dd>とろろ汁と麦飯。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://chojiya.info/" rel="noreferrer">丁子屋 公式</a><a class="ext" href="https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/36_4_shizuoka.html" rel="noreferrer">農林水産省 うちの郷土料理「とろろ汁」</a><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_65.html" rel="noreferrer">静岡市観光公式サイト</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="ishibeya" class="entry" data-reach="bus" data-d26="q" data-d27="q" data-d28="q">
+  <span class="rn" aria-hidden="true">32</span>
+  <div class="body">
+    <h3>石部屋（安倍川もち）<span class="kana">いしべや</span> <span class="conf check">要確認</span></h3>
+    <p>安倍川橋のたもとで安倍川もちを出す店。きな粉とこし餡のもちを、その場で食べられる。安倍川もちは、家康が献上されたきな粉もちを「金粉餅」と名づけたのが始まりとされる（市観光サイト）。</p>
+    <dl class="facts"><dt>距離感</dt><dd>電車・バスで30分圏（会場から直線で約2.0 km）</dd><dt>時間</dt><dd>昼から営業し、日曜も営業。通常の定休日は公式で確認できなかった（祝日の場合は前日休み、の記載のみ）</dd><dt>行き方</dt><dd>JR静岡駅北口から静鉄バス手越方面で「安倍川橋」下車、徒歩2分（市観光サイト）。葵区弥勒2-5-24、TEL 054-252-5698</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_59.html" rel="noreferrer">静岡市観光公式サイト 1</a><a class="ext" href="https://www.visit-shizuoka.com/feature/detail_54.html" rel="noreferrer">静岡市観光公式サイト 2</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day q" role="img" aria-label="2月26日（金）: 要確認"><span class="dn">26 金</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="2月27日（土）: 要確認"><span class="dn">27 土</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="2月28日（日）: 要確認"><span class="dn">28 日</span><span class="ds">△</span></span></div>
+</li>
+<li id="sawayaka" class="entry" data-reach="bus" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">34</span>
+  <div class="body">
+    <h3>炭焼きレストランさわやか マークイズ静岡店<span class="kana">さわやか</span> <span class="conf ok">確認済み</span></h3>
+    <p>静岡県内だけにあるハンバーグの店で、炭焼きの「げんこつハンバーグ」が名物。県外では販売していない。会場から最も近い店はマークイズ静岡の3階で、歩いて行く距離ではない。</p>
+    <dl class="facts"><dt>距離感</dt><dd>電車・バスで30分圏（会場から直線で約2.3 km）</dd><dt>時間</dt><dd>10:30〜21:00（LO 20:00）、受付は10:00から。木曜休み（祝日・繁忙日は営業）</dd><dt>待ち方</dt><dd>予約はできない。整理券をLINEかスマホ（位置情報が必要、15 km以内）か店頭で取る。待ち時間は公式サイトで見られる</dd><dt>場所</dt><dd>葵区柚木1026 マークイズ静岡3階（JR東静岡駅の近く）</dd><dt>初めてなら</dt><dd>げんこつハンバーグ。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.genkotsu-hb.com/shop/detail/243" rel="noreferrer">さわやか マークイズ静岡店</a><a class="ext" href="https://www.genkotsu-hb.com/faq/" rel="noreferrer">さわやか よくある質問</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="kashinoichi" class="entry" data-reach="bus" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">36</span>
+  <div class="body">
+    <h3>清水魚市場 河岸の市<span class="kana">かしのいち</span> <span class="conf ok">確認済み</span></h3>
+    <p>清水港の魚市場に並ぶ施設で、まぐろ料理の店が入る「まぐろ館」と、鮮魚や干物を売る「いちば館」がある。清水港は冷凍まぐろの取扱量が日本一とされる（国土交通省）。</p>
+    <dl class="facts"><dt>距離感</dt><dd>電車・バスで30分圏（会場から直線で約10.8 km）</dd><dt>時間</dt><dd>いちば館9:30〜17:30、水曜休み（一部の飲食店を除く）。まぐろ館は店ごとに違う</dd><dt>行き方</dt><dd>JR清水駅東口から徒歩1〜3分。清水区島崎町149、TEL 054-355-3575</dd><dt>初めてなら</dt><dd>まぐろ館でまぐろの丼。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://kashinoichi.com/about/" rel="noreferrer">河岸の市 公式</a><a class="ext" href="https://www.shimizu-uokan.com/info.html" rel="noreferrer">清水魚市場 うおかん</a><a class="ext" href="https://www.mlit.go.jp/report/press/port04_hh_000207.html" rel="noreferrer">国土交通省 みなとオアシス まぐろのまち清水</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="donburi" class="entry" data-reach="bus" data-d26="q" data-d27="q" data-d28="q">
+  <span class="rn" aria-hidden="true">38</span>
+  <div class="body">
+    <h3>用宗 どんぶりハウス<span class="kana">もちむね どんぶりはうす</span> <span class="conf check">要確認</span></h3>
+    <p>用宗漁港にある、しらす丼の店。生しらす丼は船が出た日だけで、禁漁期間（1月15日〜3月20日）は出ない。釜揚げしらす丼やまぐろ丼がある。</p>
+    <dl class="facts"><dt>距離感</dt><dd>電車・バスで30分圏（会場から直線で約5.8 km）</dd><dt>時間</dt><dd>11:00〜14:00。雨の日と、禁漁期間中の木曜は休み。臨時休業あり</dd><dt>行き方</dt><dd>JR用宗駅から徒歩10分。駿河区用宗2-18-1、TEL 054-256-6077</dd><dt>2027年2月</dt><dd>禁漁期間中なので生しらす丼はない。何を出すかは行く前に確かめる。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.pref.shizuoka.jp/sangyoshigoto/suisan/suisangyo/uocching/1003397/1043926/1028099.html" rel="noreferrer">静岡県 うおっちんぐ 用宗</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day q" role="img" aria-label="2月26日（金）: 要確認"><span class="dn">26 金</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="2月27日（土）: 要確認"><span class="dn">27 土</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="2月28日（日）: 要確認"><span class="dn">28 日</span><span class="ds">△</span></span></div>
+</li>
+<li id="wcb" class="entry" data-reach="bus" data-d26="q" data-d27="q" data-d28="q">
+  <span class="rn" aria-hidden="true">40</span>
+  <div class="body">
+    <h3>West Coast Brewing 用宗タップルーム<span class="kana">うえすとこーすとぶるーいんぐ</span> <span class="conf check">要確認</span></h3>
+    <p>用宗にある醸造所のタップルーム。最大16のタップがあり、朝から夜まで通しで開いている。宿泊していなくても利用できる。</p>
+    <dl class="facts"><dt>距離感</dt><dd>電車・バスで30分圏（会場から直線で約6.1 km）</dd><dt>時間</dt><dd>8:00〜22:00（LO 21:00）。不定休。食べ物の持ち込みは不可</dd><dt>行き方</dt><dd>JR用宗駅から徒歩約10〜12分。駿河区用宗2-26-1、TEL 054-270-3083</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.westcoastbrewing.jp/location/mochimune-taproom/" rel="noreferrer">West Coast Brewing 用宗</a><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_450.html" rel="noreferrer">静岡市観光公式サイト</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day q" role="img" aria-label="2月26日（金）: 要確認"><span class="dn">26 金</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="2月27日（土）: 要確認"><span class="dn">27 土</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="2月28日（日）: 要確認"><span class="dn">28 日</span><span class="ds">△</span></span></div>
+</li>
+<li id="shizumae" class="entry" data-reach="far" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">42</span>
+  <div class="body">
+    <h3>由比漁港 しずまえ食堂<span class="kana">しずまえしょくどう</span> <span class="conf check">要確認</span></h3>
+    <p>由比港の食堂で、桜えびのかき揚げ丼や海鮮丼を出す。2026年6月に閉店した「浜のかきあげや」のあとを受けて、2026年10月に開いた。</p>
+    <dl class="facts"><dt>距離感</dt><dd>遠方（片道30分以上）</dd><dt>時間</dt><dd>漁期外（1〜3月）は11:00〜19:00、水曜休み。営業時間を変更するというお知らせもあるので、2月の時間は公式で確かめる</dd><dt>行き方</dt><dd>JR由比駅から歩く。店の前は駐車禁止で、由比港の駐車場を使う。清水区由比今宿字浜1127、TEL 054-903-9362</dd><dt>2027年2月</dt><dd>桜えびの漁期外。生の桜えびが出るかは要確認。</dd><dt>初めてなら</dt><dd>桜えびのかき揚げ丼。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.shizumae-shokudo.com/" rel="noreferrer">しずまえ食堂 公式</a><a class="ext" href="https://www.yuikou.jp/chokubai/" rel="noreferrer">由比港漁協 直売所</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="marutoyo" class="entry" data-reach="far" data-d26="q" data-d27="q" data-d28="q">
+  <span class="rn" aria-hidden="true">44</span>
+  <div class="body">
+    <h3>久能の石垣いちご狩り（まるとよ苺園）<span class="kana">くのう いしがきいちご</span> <span class="conf check">要確認</span></h3>
+    <p>国道150号沿いの「久能いちご海岸通り」には、石垣でいちごを育てる農園が並ぶ。石垣いちごは明治に、久能山東照宮の宮司から苗を得て始まったとされる（静岡市）。まるとよ苺園は60分のいちご狩りで、当日分のいちごがあれば予約なしでも入れる。</p>
+    <dl class="facts"><dt>距離感</dt><dd>遠方（片道30分以上）（会場から直線で約7.3 km）</dd><dt>時間</dt><dd>11:00〜17:00、不定休。現金のみ。予約は電話 054-237-1877</dd><dt>行き方</dt><dd>静鉄バス石田街道線「安居」から徒歩2分（公式）。駿河区安居485-1</dd><dt>料金</dt><dd>2026〜27年の料金は未発表。前シーズンの料金表は公式サイトで見られる</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://marutoyo-ichigo.com/ichigo-picking/" rel="noreferrer">まるとよ苺園 いちご狩り</a><a class="ext" href="https://www.city.shizuoka.lg.jp/s5984/s005520.html" rel="noreferrer">静岡市 久能いちご海岸通り</a><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_22.html" rel="noreferrer">静岡市観光公式サイト</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day q" role="img" aria-label="2月26日（金）: 要確認"><span class="dn">26 金</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="2月27日（土）: 要確認"><span class="dn">27 土</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="2月28日（日）: 要確認"><span class="dn">28 日</span><span class="ds">△</span></span></div>
+</li>
+<li id="strawberryfield" class="entry" data-reach="far" data-d26="q" data-d27="q" data-d28="q">
+  <span class="rn" aria-hidden="true">46</span>
+  <div class="body">
+    <h3>ストロベリーフィールド（石垣いちご）<span class="kana">すとろべりーふぃーるど</span> <span class="conf check">要確認</span></h3>
+    <p>久能海岸の清水区側にある石垣いちごの農園で、時間制限のない食べ放題。農園カフェもある。完全予約制ではないが、事前の予約をすすめている。</p>
+    <dl class="facts"><dt>距離感</dt><dd>遠方（片道30分以上）（会場から直線で約9.2 km）</dd><dt>時間</dt><dd>9:30〜16:00（最終受付15:00）</dd><dt>行き方</dt><dd>JR清水駅からバス約25分、徒歩1分（公式）。清水区増259</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://strawberryfield-ishigaki.com/" rel="noreferrer">ストロベリーフィールド 公式</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day q" role="img" aria-label="2月26日（金）: 要確認"><span class="dn">26 金</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="2月27日（土）: 要確認"><span class="dn">27 土</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="2月28日（日）: 要確認"><span class="dn">28 日</span><span class="ds">△</span></span></div>
+</li></ol></section>
+<section data-group id="basics"><h2>名物の基本</h2><p class="group-lead">店を選ぶ前に知っておくと楽しい、静岡市の名物。2月下旬に食べられるかどうかも書いた。</p><ol class="entries"><li id="oden-basics" class="entry" data-reach="">
+  <span class="rn" aria-hidden="true">48</span>
+  <div class="body">
+    <h3>静岡おでん<span class="kana">しずおかおでん</span> <span class="conf ok">確認済み</span></h3>
+    <p>具をすべて串に刺し、色の黒いだし汁で煮込み、青のりとだし粉をかけて食べる静岡市の郷土料理（農林水産省）。大正時代に駄菓子屋で売られたのが始まりで、戦後に牛すじや豚もつを使うようになり、市の中心街におでん街ができた。</p>
+    <dl class="facts"><dt>2月下旬</dt><dd>冬が主役の季節。おでん祭も開かれる。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/36_16_shizuoka.html" rel="noreferrer">農林水産省 うちの郷土料理「静岡おでん」</a><a class="ext" href="https://odenfair.com/" rel="noreferrer">静岡おでん祭 公式</a><a class="ext" href="https://www.visit-shizuoka.com/feature/detail_33.html" rel="noreferrer">静岡市観光公式サイト</a></p>
+    
+  </div>
+  
+</li>
+<li id="hanpen" class="entry" data-reach="">
+  <span class="rn" aria-hidden="true">50</span>
+  <div class="body">
+    <h3>黒はんぺん<span class="kana">くろはんぺん</span> <span class="conf ok">確認済み</span></h3>
+    <p>サバやイワシなどを骨や皮ごとすり身にした、灰色で半円形のはんぺん。焼津の特産だが、県内のほぼ全域で食べられている。おでんの具にも、フライにもする（農林水産省）。</p>
+    
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/36_1_shizuoka.html" rel="noreferrer">農林水産省 うちの郷土料理「黒はんぺんフライ」</a><a class="ext" href="https://odenfair.com/" rel="noreferrer">静岡おでん祭 公式</a></p>
+    
+  </div>
+  
+</li>
+<li id="abekawa" class="entry" data-reach="">
+  <span class="rn" aria-hidden="true">52</span>
+  <div class="body">
+    <h3>安倍川もち<span class="kana">あべかわもち</span> <span class="conf ok">確認済み</span></h3>
+    <p>きな粉や小豆餡をまぶしたもち。家康の命名とする説と、安倍川の茶屋の名物だったとする説の両方を農林水産省が紹介している。安倍川橋のたもとに今も店が並ぶ。</p>
+    
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/36_18_shizuoka.html" rel="noreferrer">農林水産省 うちの郷土料理「安倍川もち」</a><a class="ext" href="https://www.visit-shizuoka.com/feature/detail_54.html" rel="noreferrer">静岡市観光公式サイト</a></p>
+    
+  </div>
+  
+</li>
+<li id="tororo" class="entry" data-reach="">
+  <span class="rn" aria-hidden="true">54</span>
+  <div class="body">
+    <h3>とろろ汁<span class="kana">とろろじる</span> <span class="conf ok">確認済み</span></h3>
+    <p>自然薯をすりおろし、だしと味噌でのばして麦飯にかける、丸子宿の名物。芭蕉の句「梅若菜 丸子の宿の とろろ汁」や、『東海道中膝栗毛』にも出てくる（農林水産省）。</p>
+    <dl class="facts"><dt>2月下旬</dt><dd>冬に食べられる料理。店ごとの提供は要確認。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/36_4_shizuoka.html" rel="noreferrer">農林水産省 うちの郷土料理「とろろ汁」</a></p>
+    
+  </div>
+  
+</li>
+<li id="tea" class="entry" data-reach="">
+  <span class="rn" aria-hidden="true">56</span>
+  <div class="body">
+    <h3>静岡茶と緑茶割り<span class="kana">しずおかちゃ</span> <span class="conf ok">確認済み</span></h3>
+    <p>静岡県の茶の栽培面積（令和7年）と荒茶の産出額（令和6年）は全国1位（静岡県）。生産量では1位ではない点に注意。静岡茶の始まりは安倍川中流の足久保で、茶祖は聖一国師とされる（静岡市）。焼酎の静岡茶割りは、静岡では「静岡割り」とも呼ばれる（市観光サイト）。</p>
+    
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.pref.shizuoka.jp/kensei/information/myshizuoka/1002256/1040939/1011293.html" rel="noreferrer">静岡県 日本一のお茶</a><a class="ext" href="https://www.ochanomachi-shizuokashi.jp/efforts/productionarea/" rel="noreferrer">お茶のまち静岡市 産地</a><a class="ext" href="https://www.visit-shizuoka.com/feature/detail_33.html" rel="noreferrer">静岡市観光公式サイト</a></p>
+    
+  </div>
+  
+</li>
+<li id="wasabi" class="entry" data-reach="">
+  <span class="rn" aria-hidden="true">58</span>
+  <div class="body">
+    <h3>わさびとわさび漬け<span class="kana">わさび</span> <span class="conf ok">確認済み</span></h3>
+    <p>静岡市は、葵区有東木をわさび栽培発祥の地としている。わさび漬けは、明治22年の静岡駅開業とともに駅で売られ始めた（農林水産省）。駅の近くで買える。</p>
+    
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.city.shizuoka.lg.jp/okushizuoka/spot/s000147.html" rel="noreferrer">静岡市 有東木</a><a class="ext" href="https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/36_3_shizuoka.html" rel="noreferrer">農林水産省 うちの郷土料理「わさび漬け」</a><a class="ext" href="https://tamaruya.co.jp/" rel="noreferrer">田丸屋本店</a></p>
+    
+  </div>
+  
+</li>
+<li id="sakuraebi" class="entry" data-reach="">
+  <span class="rn" aria-hidden="true">60</span>
+  <div class="body">
+    <h3>桜えび<span class="kana">さくらえび</span> <span class="conf ok">確認済み</span></h3>
+    <p>国内で水揚げされるのは駿河湾だけで、港は由比港と大井川港。漁は明治27年に始まった。漁期は春と秋で、6月11日〜9月30日は禁漁（由比港漁協）。</p>
+    <dl class="facts"><dt>2月下旬</dt><dd>漁期外。冷凍、釜揚げ、素干し、かき揚げで味わう。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.yuikou.jp/sachi/sakuraebi/" rel="noreferrer">由比港漁協 桜えび</a><a class="ext" href="https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/36_28_shizuoka.html" rel="noreferrer">農林水産省 うちの郷土料理「桜えびのかき揚げ」</a></p>
+    
+  </div>
+  
+</li>
+<li id="shirasu" class="entry" data-reach="">
+  <span class="rn" aria-hidden="true">62</span>
+  <div class="body">
+    <h3>しらす<span class="kana">しらす</span> <span class="conf ok">確認済み</span></h3>
+    <p>用宗や由比などで水揚げされる。静岡市の公式ページは、禁漁期間を1月15日〜3月20日としている。</p>
+    <dl class="facts"><dt>2月下旬</dt><dd>禁漁期間中で、生しらすは出ない。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.city.shizuoka.lg.jp/s2473/s005021.html" rel="noreferrer">静岡市 しらすの禁漁期間</a><a class="ext" href="https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/36_23_shizuoka.html" rel="noreferrer">農林水産省 うちの郷土料理「生しらす丼」</a></p>
+    
+  </div>
+  
+</li>
+<li id="maguro" class="entry" data-reach="">
+  <span class="rn" aria-hidden="true">64</span>
+  <div class="body">
+    <h3>まぐろ（清水港）<span class="kana">まぐろ</span> <span class="conf ok">確認済み</span></h3>
+    <p>清水港（江尻地区）は冷凍まぐろの取扱量が日本一の港で、「みなとオアシス まぐろのまち清水」がある（国土交通省）。冷凍が主なので、季節を問わない。</p>
+    
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.mlit.go.jp/report/press/port04_hh_000207.html" rel="noreferrer">国土交通省 みなとオアシス まぐろのまち清水</a></p>
+    
+  </div>
+  
+</li>
+<li id="ichigo" class="entry" data-reach="">
+  <span class="rn" aria-hidden="true">66</span>
+  <div class="body">
+    <h3>石垣いちご<span class="kana">いしがきいちご</span> <span class="conf ok">確認済み</span></h3>
+    <p>久能山の南、駿河湾に面した斜面で、石垣の熱を使って育てるいちご。市の観光サイトは「120年続く観光いちご狩り発祥の地」と紹介している。</p>
+    <dl class="facts"><dt>2月下旬</dt><dd>旬。1〜2月がおいしい時期とされる。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.city.shizuoka.lg.jp/s5984/s005520.html" rel="noreferrer">静岡市 久能いちご海岸通り</a><a class="ext" href="https://www.visit-shizuoka.com/spot/detail_22.html" rel="noreferrer">静岡市観光公式サイト</a></p>
+    
+  </div>
+  
+</li>
+<li id="taimeshi" class="entry" data-reach="">
+  <span class="rn" aria-hidden="true">68</span>
+  <div class="body">
+    <h3>駅弁「鯛めし」<span class="kana">たいめし</span> <span class="conf ok">確認済み</span></h3>
+    <p>静岡駅の駅弁の東海軒は、明治22年から汽車弁を売り、「元祖鯛めし」を名乗る。鯛めしは明治29年からある（ASTY静岡）。</p>
+    
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.tokaiken.jp/" rel="noreferrer">東海軒 公式</a><a class="ext" href="https://www.asty-shizuoka.co.jp/asty/shopdata/204" rel="noreferrer">ASTY静岡 東海軒</a></p>
+    
+  </div>
+  
+</li></ol></section>
+<section data-group id="souvenir"><h2>おみやげ</h2><p class="group-lead">帰りの新幹線の前に、静岡駅で買える。</p><ol class="entries"><li id="rakuichi" class="entry" data-reach="walk" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">70</span>
+  <div class="body">
+    <h3>駿府楽市<span class="kana">すんぷらくいち</span> <span class="conf ok">確認済み</span></h3>
+    <p>静岡駅のASTY静岡にある土産店。工芸品、お茶、菓子、わさび漬けなどがそろう。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏（会場から直線で約0.4 km）</dd><dt>時間</dt><dd>9:00〜21:00。休みは1月1日のみ。JR静岡駅から徒歩2分、TEL 054-251-1147</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://sunpurakuichi.co.jp/tenpo/" rel="noreferrer">駿府楽市 店舗</a><a class="ext" href="https://www.visit-shizuoka.com/feature/detail_205.html" rel="noreferrer">静岡市観光公式サイト</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="parche" class="entry" data-reach="walk" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">72</span>
+  <div class="body">
+    <h3>静岡パルシェ 食彩館（田丸屋 パルシェ店ほか）<span class="kana">しずおかぱるしぇ</span> <span class="conf ok">確認済み</span></h3>
+    <p>静岡駅の駅ビル。1階の食彩館に、わさび漬けの田丸屋や安倍川もちの店などが入る。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏（会場から直線で約0.4 km）</dd><dt>時間</dt><dd>食彩館9:30〜20:00、本館10:00〜20:00（店により異なる）。葵区黒金町49</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.parche.co.jp/" rel="noreferrer">静岡パルシェ</a><a class="ext" href="https://www.parche.co.jp/tenants/55" rel="noreferrer">パルシェ 田丸屋</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="tokaiken" class="entry" data-reach="walk" data-d26="o" data-d27="o" data-d28="o">
+  <span class="rn" aria-hidden="true">74</span>
+  <div class="body">
+    <h3>東海軒 ASTY静岡店<span class="kana">とうかいけん</span> <span class="conf ok">確認済み</span></h3>
+    <p>駅弁の東海軒の店。鯛めしなどを新幹線に持ち込める。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏（会場から直線で約0.4 km）</dd><dt>時間</dt><dd>6:30〜21:00。TEL 054-287-7112</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.asty-shizuoka.co.jp/asty/shopdata/204" rel="noreferrer">ASTY静岡 東海軒</a></p>
+    
+  </div>
+  <div class="days" role="group" aria-label="2月26日〜28日の営業の目安"><span class="day o" role="img" aria-label="2月26日（金）: 定休日に当たらない見込み"><span class="dn">26 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月27日（土）: 定休日に当たらない見込み"><span class="dn">27 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="2月28日（日）: 定休日に当たらない見込み"><span class="dn">28 日</span><span class="ds">○</span></span></div>
+</li></ol></section></div>
+    </main>
+    <nav class="pager" aria-label="前後のシート"><a class="prev" href="../"><span class="pl">前のシート</span><span class="pt">静岡</span></a><a class="next" href="../see/"><span class="pl">次のシート</span><span class="pt">観る</span></a></nav>
+    <footer class="colophon">
+  <p>PyCon mini Shizuoka 2027 参加者のための、ボランティアによる非公式の静岡案内。営業時間・料金・運行・休館は2026-12-14（2026年12月14日）時点の情報で、2027年2月までに変わることがある。出発前に各項目の出典で確かめてほしい。</p>
+  <p><a class="ext" href="https://shizuoka.pycon.jp/2027" rel="noreferrer">PyCon mini Shizuoka 2027 公式サイト</a><br>
+  <a href="../about/#sources">出典の一覧</a></p>
+</footer>
+  </div>
+</div></div>
+</body>
+</html>
